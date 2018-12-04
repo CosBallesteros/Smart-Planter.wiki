@@ -1,5 +1,5 @@
 1. [The project explanation](https://github.com/CosBallesteros/Smart-Planter/wiki/The-project-explanation)
-2. [Components]
+2. [Components](https://github.com/CosBallesteros/Smart-Planter/wiki/COMPONENTS)
 3. [Electric Diagram]
 4. [Flow Diagram]
 5. [Final Reflexion]
