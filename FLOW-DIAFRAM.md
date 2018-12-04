@@ -1,1 +1,1 @@
-[Flow Diagram](https://github.com/CosBallesteros/Smart-Planter/blob/master/flow.jpg)
+![Flow diagram](https://github.com/CosBallesteros/Smart-Planter/blob/master/flow.jpg)
